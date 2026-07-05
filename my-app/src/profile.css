@@ -1,0 +1,143 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: #0749ba;
+    padding: 40px;
+}
+
+/* Table Styling */
+table {
+    width: 95%;
+    margin: 30px auto;
+    border-collapse: collapse;
+    background: #560303;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Caption */
+caption {
+    font-size: 28px;
+    font-weight: bold;
+    color: #24292f;
+    padding: 18px;
+    background: #2c5885;
+    letter-spacing: 1px;
+}
+
+/* Header */
+thead {
+    background: #24292f;
+    color: rgb(26, 162, 78);
+}
+
+thead th {
+    padding: 16px;
+    font-size: 16px;
+    text-align: center;
+    border-bottom: 2px solid #444;
+}
+
+/* Table Cells */
+tbody td {
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #b81c1c;
+    font-size: 15px;
+    color: #149349;
+}
+
+/* Alternate Row Colors */
+tbody tr:nth-child(even) {
+    background: #941212;
+}
+
+/* Hover Effect */
+tbody tr:hover {
+    background: #e21e1e;
+    transform: scale(1.01);
+    transition: 0.3s ease;
+}
+
+/* Avatar */
+tbody img {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    border: 3px solid #24292f;
+    object-fit: cover;
+    transition: 0.3s;
+}
+
+tbody img:hover {
+    transform: scale(1.15);
+    border-color: #0d6efd;
+}
+
+/* Links */
+tbody td:nth-child(3),
+tbody td:nth-child(4) {
+    max-width: 220px;
+    word-break: break-word;
+    color: #fd0dc5;
+    font-size: 14px;
+}
+
+/* Footer */
+tfoot {
+    background: #ce062b;
+    color: rgb(233, 251, 41);
+    font-weight: bold;
+}
+
+tfoot td {
+    padding: 15px;
+    text-align: center;
+    font-size: 18px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    table {
+        width: 100%;
+        font-size: 13px;
+    }
+
+    thead th,
+    tbody td {
+        padding: 10px;
+    }
+
+    tbody img {
+        width: 50px;
+        height: 50px;
+    }
+
+    caption {
+        font-size: 22px;
+    }
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    tbody img {
+        width: 45px;
+        height: 45px;
+    }
+}
